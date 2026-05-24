@@ -21,7 +21,7 @@ It's distilled from a real production integration and covers the non-obvious det
 ## Install
 
 ```bash
-git clone https://github.com/<org>/monime-claude-skill.git \
+git clone https://github.com/Hadesalive/monime-claude-skill.git \
   ~/.claude/skills/monime-integration
 ```
 
